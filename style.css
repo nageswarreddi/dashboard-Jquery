@@ -1,0 +1,274 @@
+html, body {
+  height: 100%;
+  overflow: hidden; /* prevent the entire page from scrolling */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+  font-family: Arial;
+}
+/* make the flex container fill the viewport so that children can scroll independently */
+.container{
+  display: flex;
+  height: 100vh;
+  overflow: hidden; /* prevent page scrolling */
+}
+
+/* sidebar styles */
+.left-main {
+  width: 25%;
+  height: 100vh;            /* full viewport height */
+  overflow-y: auto;        /* scrollable content */
+  border-right: 1px solid black;
+  /* height: 150vh; */
+}
+
+/* keep the logo at the top of sidebar */
+.container .left-main .logo {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  height: 100px;
+  padding-top: 10px;
+  z-index: 5;
+}
+
+/* main content area */
+.main {
+  flex: 1;
+  height: 100vh;
+  overflow-y: auto;
+  /* ensure header can stick if needed */
+}
+
+.nav-1 {
+  margin-left: 15px;
+  list-style-type: none;
+  display: flex;
+  margin-top: 15px;
+  flex-direction: column;
+  margin-bottom: 25px;
+}
+
+
+ul li{
+    padding: 10px;
+}
+.nav-1 li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.left-main {
+  border-right: 1px solid black;
+  width: 25%;
+  height: 100vh;          /* ensure sidebar occupies full viewport */
+  overflow-y: auto;      /* allow sidebar to scroll independently */
+}
+.nav-2 {
+  margin-left: 15px;
+  list-style-type: none;
+  display: flex;
+  margin-top: 15px;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+.nav-2 li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-3 li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-3 {
+  margin-left: 15px;
+  list-style-type: none;
+  display: flex;
+  margin-top: 15px;
+  flex-direction: column;
+}
+
+/* HEADER */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px 3px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  width: 100%; /* fill available width of main area */
+}
+.header .header-left .menu-bar img{
+  height: 30px;
+  width: 30px;
+  align-items: center;
+  padding: 5px;
+  background-color: white;
+border: 1px solid black ;
+border-radius: 5px;
+
+
+}
+.header-left {
+  display: flex;
+  gap: 20px;
+  margin-left: 10px;
+  padding: px 5px;
+}
+.container .left-main p{
+    color:darkgray;
+    margin-top: 100px;
+    margin-left: 10px;
+}
+p{
+    color:darkgray;
+    margin-top: 5px;
+    margin-left: 10px;
+
+
+}
+
+/* SEARCH */
+.search-box input {
+  width: 500px;
+  padding: 10px 80px 10px 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+}
+.search-box {
+  display: flex;
+}
+.shortcut {
+  position: relative;
+  left: -50px;
+  top: 10px;
+}
+
+/* RIGHT SIDE */
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.header .header-right
+
+/* ICONS */
+.icon img {
+  width: 30px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.profile {
+  justify-content: center;
+  gap: 15px;
+  align-items: center;
+  display: flex;
+}
+
+.card {
+  background: white;
+  padding: 80px;
+  border-radius: 10px;
+  width: 300px;
+  /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); */
+  /* flex-direction: column; */
+  border: 1px solid lightgray;
+  display: flex;
+  /* text-align: left; */
+  /* justify-content: left; */
+  /* margin: 20px; */
+  flex-direction: column;
+  
+}
+.cards {
+  display: flex;
+  gap:20px;
+  margin-bottom: 20px;
+  /* text-align: left; */
+  justify-content: space-between;
+}
+.cards .card .img-1{
+    width: 5vw;
+    height:5vh;
+    background-color: gray;
+    border-radius: 5px;
+    padding: 5px;
+}
+.cards .card p{
+    position:relative;
+    right:70px;
+    margin-top: 20px;
+
+}
+.cards .card span{
+    position:relative;
+    top:70px;
+    right:140px;
+    font-weight: bold ;
+}
+.container-1 {
+  display: flex; 
+  flex-direction: column;
+  padding: 30px;
+  width: 50vw;
+}
+.container-1 .card-2{
+   border: 2px solid;
+   width:650px;
+   /* height: 750px; */
+   gap:20px;
+  
+}
+.container .main .info{
+  display: flex;
+}
+.info .container-2 p{
+  font-weight:bold;
+  color:black
+}
+.container-2{
+  border-color: black;
+  border-radius:10px;
+  gap: 40px;
+  /* background-color: black; */
+  width:600px;
+  height:700px;
+  border:2px solid black
+  margin:2px;
+}
+.info .container-1 .card-1 p{
+  font-weight:bold;
+  color: black;
+  margin:30px;
+  margin-left:30px;
+  border-color: aqua;
+  /* background-color: black; */
+   height:150px;
+   border-radius: 10px;
+   background: white;
+   /* border: 2px solid black; */
+
+}
+/*.info .container-1 img{
+  width:60 px;
+  heigth:300px;
+}
+
